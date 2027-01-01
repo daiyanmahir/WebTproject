@@ -10,30 +10,30 @@ let complaints2=document.getElementById('viewallcomplaintbtn');
 
 // go to item page2
 items2.addEventListener('click',function(){
-    window.location.href='adminitem.html';
+    window.location.href='./adminitem.php';
 })
 // go to user page2
 users2.addEventListener('click',function(){
-    window.location.href='adminuser.html';
+    window.location.href='./adminuser.php';
 })
 // go to complaint page2
 complaints2.addEventListener('click',function(){
-    window.location.href='admincomplaint.html';
+    window.location.href='./admincomplaint.php';
 })
 
 // go to item page
 items.addEventListener('click',function(){
-    window.location.href='adminitem.html';
+    window.location.href='./adminitem.php';
 })
 // go to user page
 users.addEventListener('click',function(){
-    window.location.href='adminuser.html';
+    window.location.href='./adminuser.php';
 })
 // go to complaint page
 complaints.addEventListener('click',function(){
-    window.location.href='admincomplaint.html';
+    window.location.href='./admincomplaint.php';
 })
 // logout
 logout.addEventListener('click',function(){
-    window.location.href='login.html';
+    window.location.href='./login.php';
 })
