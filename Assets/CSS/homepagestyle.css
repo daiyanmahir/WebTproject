@@ -82,3 +82,8 @@ body{
     
     
 }
+#midmain{
+    display: flex;
+    justify-content: center;
+  
+}

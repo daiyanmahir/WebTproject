@@ -21,7 +21,7 @@
         </div>
 
         <div id="righthead">
-           <a href="register.html">Sign in/Join</a>
+           <a href="./register.php">Sign in/Join</a>
 
         </div>
 </div>
@@ -67,20 +67,20 @@
      <div id="buttons">
         <button id="btn1">I lost something</button>
         <button id="btn2">I found something</button>
-           
       </div> 
 
     </div>
-
-
+  <br>
+<!-- Mid Main -->
     <div id="midmain">
 
-
+    <img src="240_F_1135376117_C3zCMB5tMxUsz2rOQzEOITEVG6IG5LRP.jpg" alt="">
         
     </div>
     <div id="lowmain"></div>
 
  </div>
+ <br>
 
  <!-- Footer -->
   <div id="foot">

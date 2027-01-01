@@ -43,8 +43,9 @@
     color:white ;
     text-decoration: none;
     font-size: 12px;
-    padding-top: 29px;
-    padding-right: 20px;
+    margin-top: 29px;
+    margin-right: 20px;
+    margin-bottom: 20px;
 
 }
 #righthead a:hover{
