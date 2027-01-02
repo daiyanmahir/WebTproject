@@ -2,8 +2,8 @@
 <html>
 <head>
     <title>Account Settings - BackToYou</title>
-    <link rel="stylesheet" href="finder.css">
-    <script src="finder.js"></script>
+    <link rel="stylesheet" href="../../assets/css/finder.css">
+    <script src="../../assets/js/finder.js"></script>
 </head>
 <body>
 

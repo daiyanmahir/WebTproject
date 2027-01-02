@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard</title>
-    <link rel="stylesheet" href="common.css">
-    <link rel="stylesheet" href="admindashboard.css">
+    <link rel="stylesheet" href="../../assets/css/common.css">
+    <link rel="stylesheet" href="../../assets/css/admindashboard.css">
 </head>
 <body>
     <!--Header -->
@@ -218,6 +218,6 @@
     
 
 <!-- JS -->
- <script src="admindashboard.js"></script>
+ <script src="../../assets/js/admindashboard.js"></script>
 </body>
 </html>

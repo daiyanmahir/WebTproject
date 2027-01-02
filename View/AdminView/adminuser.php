@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Items</title>
-    <link rel="stylesheet" href="common.css">
-    <link rel="stylesheet" href="adminuser.css">
+    <link rel="stylesheet" href="../../assets/css/common.css">
+    <link rel="stylesheet" href="../../assets/css/adminuser.css">
 </head>
 <body>
     <!--Header -->
@@ -244,6 +244,6 @@
     
 
 <!-- JS -->
- <script src="adminuser.js"></script>
+ <script src="../../assets/js/adminuser.js"></script>
 </body>
 </html>
