@@ -33,7 +33,7 @@ class model {
     }
     public function checkEmail($email) {
 
-        $sql = "Select * from users WHERE email = ?";
+        $sql = "Select * from users where email = ?";
 
         $stat = $this->conn->prepare($sql);
         $stat->bind_param("s", $email);
@@ -48,6 +48,34 @@ class model {
         $stat->close();
         return false;
     }
+    public function loginCheck($email, $password) {
+
+    $sql = "Select * from users where email = ?";
+
+    $stat = $this->conn->prepare($sql);
+    $stat->bind_param("s", $email);
+    $stat->execute();
+
+    $result = $stat->get_result();
+
+    if ($result->num_rows > 0) {
+
+        $user = $result->fetch_assoc();
+
+        if (password_verify($password, $user["password"])) {
+
+            $role = $user["role"];
+
+            $stat->close();
+
+            return $role;
+        }
+    }
+
+    $stat->close();
+
+    return false;
+}
 }
 
 ?>
