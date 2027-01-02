@@ -1,10 +1,35 @@
+<?php
+session_start();
+$email = $_SESSION["old_email"] ?? "";
+
+$ee = $_COOKIE["ee"] ?? "";
+$ep = $_COOKIE["ep"] ?? "";
+$loginerror = $_COOKIE["loginerror"] ?? "";
+
+if(isset($_SESSION["role"])){
+  $role=$_SESSION["role"];
+
+        if ($role == "finder") {
+     
+            header("Location: ../../view/finderview/finder-dashboard.php");
+            exit();
+        }
+        else if ($role == "owner") {
+            header("Location: ../../view/ownerview/ownerDashboard.php");
+            exit();
+        }
+
+}
+
+?>
+
 <!DOCTYPE html>
 <html>
 <head>
     <title>Login - BackToYou</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/common.css">
-    <script src="../../assets/js/finder.js"></script>
+    <script src="../../assets/js/login.js"></script>
 </head>
 <body>
   <!--Header -->
@@ -28,9 +53,9 @@
     <div class="panel">
         <h2>Login</h2>
         
-        <form id="indexForm">
+        <form id="indexForm" method="POST" action="../../controller/admincontroller/logincontroller.php" >
             <label>Email</label>
-            <input type="email" name="email">
+            <input type="email" name="email"  value="<?php echo $email; ?>">
             <span id="errorLoginEmail" class="error-msg">Please enter your email.</span>
 
             <label>Password</label>
@@ -39,6 +64,8 @@
 
             <button type="submit">Login</button>
         </form>
+        <br>
+        <?php echo "<span style='color:red'>$loginerror</span>" ?>
         <br>
         <p>Don't have an account? <a href="./register.php">Register Here</a></p>
     </div>
