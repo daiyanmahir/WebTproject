@@ -1,9 +1,34 @@
+<?php
+session_start();
+if(isset($_SESSION["role"])){
+  $role=$_SESSION["role"];
+
+        if ($role == "admin") {
+     
+            header("Location: ../../view/adminview/admindashboard.php");
+            exit();
+        }
+        else if ($role == "owner") {
+            header("Location: ../../view/ownerview/ownerDashboard.php");
+            exit();
+        }
+        else if($role!="finder"){
+            header("Location: ../../view/adminview/login.php");
+            exit();
+        }
+
+}
+else{
+              header("Location: ../../view/adminview/login.php");
+            exit();
+}
+?>
 <!DOCTYPE html>
 <html>
 <head>
     <title>Account Settings - BackToYou</title>
-    <link rel="stylesheet" href="finder.css">
-    <script src="finder.js"></script>
+<link rel="stylesheet" href="../../assets/css/finder.css">
+    <script src="../../assets/css/finder.js"></script>
 </head>
 <body>
 
@@ -13,12 +38,12 @@
 </header>
 
 <nav>
-    <a href="finder-dashboard.html">Dashboard</a>
-    <a href="found-reports.html">Found Reports</a>
-    <a href="claim-verification.html">Claim Verification</a>
-    <a href="handover-appointments.html">Handover Appointments</a>
-    <a href="account-settings.html">Account Settings</a>
-    <a href="login.html">Logout</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=dashboard">Dashboard</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=found">Found Reports</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=claim">Claim Verification</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=appointments">Handover Appointments</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=settings">Account Settings</a>
+    <a href="../../controller/findercontroller/pagecontroller.php?p=logout">Logout</a>
 </nav>
 
 <div class="container">
