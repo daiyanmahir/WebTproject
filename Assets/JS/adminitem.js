@@ -3,21 +3,21 @@ let users=document.getElementById('btn3');
 let complaints=document.getElementById('btn4');
 let logout=document.getElementById('btn5')
 
-// got to item page
+// got to dashboard page
 dashboard.addEventListener('click',function(){
-    window.location.href='./admindashboard.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=dashboard';
 })
 // got to user page
 users.addEventListener('click',function(){
-    window.location.href='./adminuser.php';
+     window.location.href='../../controller/admincontroller/pagecontroller.php?p=user';
 })
 // got to complaint page
 complaints.addEventListener('click',function(){
-    window.location.href='./admincomplaint.php';
+     window.location.href='../../controller/admincontroller/pagecontroller.php?p=complaint';
 })
 // logout
 logout.addEventListener('click',function(){
-    window.location.href='./login.php';
+    window.location.href='../../controller/admincontroller/logoutcontroller.php';
 })
 
 //Search

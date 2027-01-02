@@ -7,7 +7,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $name = htmlspecialchars(trim($_POST["full_name"]) ?? "");
     $email = htmlspecialchars(trim($_POST["email"]) ?? "");
     $phone = htmlspecialchars(trim($_POST["phone"]) ?? "");
-    $password = htmlspecialchars($_POST["password"]) ?? "";
+    $password = $_POST["password"] ?? "";
     $confirm_password = htmlspecialchars($_POST["confirm_password"]) ?? "";
     $role = $_POST["role"] ?? "";
 

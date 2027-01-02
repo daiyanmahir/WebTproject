@@ -1,3 +1,28 @@
+<?php
+session_start();
+if(isset($_SESSION["role"])){
+  $role=$_SESSION["role"];
+
+        if ($role == "finder") {
+     
+            header("Location: ../../view/finderview/finder-dashboard.php");
+            exit();
+        }
+        else if ($role == "owner") {
+            header("Location: ../../view/ownerview/ownerDashboard.php");
+            exit();
+        }
+        else if($role!="admin"){
+            header("Location: ../../view/adminview/login.php");
+            exit();
+        }
+
+}
+else{
+              header("Location: ../../view/adminview/login.php");
+            exit();
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
