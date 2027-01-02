@@ -18,6 +18,10 @@ if(isset($_SESSION["role"])){
             header("Location: ../../view/ownerview/ownerDashboard.php");
             exit();
         }
+        else if($role=="admin"){
+            header("Location: ../../view/adminview/admindashboard.php");
+            exit();
+        }
 
 }
 

@@ -56,6 +56,11 @@ if ($error) {
             header("Location: ../../view/ownerview/ownerDashboard.php");
             exit();
         }
+        else if($role == "admin"){
+            unset($_SESSION["old_email"]);
+            header("Location: ../../view/adminview/admindashboard.php");
+            exit();
+        }
 
     } else {
         $_SESSION["old_email"] = $email;
