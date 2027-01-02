@@ -2,9 +2,9 @@
 <html>
 <head>
     <title>Login - BackToYou</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="common.css">
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/common.css">
+    <script src="../../assets/js/finder.js"></script>
 </head>
 <body>
   <!--Header -->
@@ -44,12 +44,12 @@
     </div>
 </div>
 <!-- Temporary -->
-<div> Temporary Login
+<!-- <div> Temporary Login
     <br>
-    <a href="../View/admindashboard.php">Admin</a>
-    <a href="./finder-dashboard.php">Finder</a>
-    <a href="./ownerDashboard.php">Owner</a>
-</div>
+    <a href="./admindashboard.php">Admin</a>
+    <a href="../finderview/finder-dashboard.php">Finder</a>
+    <a href="../ownerview/ownerDashboard.php">Owner</a>
+</div> -->
 
 
  <!-- Footer -->
