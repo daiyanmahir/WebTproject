@@ -4,7 +4,7 @@ require_once "../../model/adminmodel/registermodel.php";
 
 if($_SERVER["REQUEST_METHOD"]=="POST"){
     $email = htmlspecialchars(trim($_POST["email"])) ?? "";
-    $password = htmlspecialchars(trim($_POST["password"])) ?? "";
+    $password = trim($_POST["password"]) ?? "";
 
 $ee = "";
 $ep = "";

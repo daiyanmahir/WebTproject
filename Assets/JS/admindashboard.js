@@ -10,30 +10,30 @@ let complaints2=document.getElementById('viewallcomplaintbtn');
 
 // go to item page2
 items2.addEventListener('click',function(){
-    window.location.href='./adminitem.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=item';
 })
 // go to user page2
 users2.addEventListener('click',function(){
-    window.location.href='./adminuser.php';
+   window.location.href='../../controller/admincontroller/pagecontroller.php?p=user';
 })
 // go to complaint page2
 complaints2.addEventListener('click',function(){
-    window.location.href='./admincomplaint.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=complaint';
 })
 
 // go to item page
 items.addEventListener('click',function(){
-    window.location.href='./adminitem.php';
+   window.location.href='../../controller/admincontroller/pagecontroller.php?p=item';
 })
 // go to user page
 users.addEventListener('click',function(){
-    window.location.href='./adminuser.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=user';
 })
 // go to complaint page
 complaints.addEventListener('click',function(){
-    window.location.href='./admincomplaint.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=complaint';
 })
 // logout
 logout.addEventListener('click',function(){
-    window.location.href='./login.php';
+    window.location.href='../../controller/admincontroller/logoutcontroller.php';
 })

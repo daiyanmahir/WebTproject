@@ -5,19 +5,19 @@ let logout=document.getElementById('btn5')
 
 // got to dashboard page
 dashboard.addEventListener('click',function(){
-    window.location.href='./admindashboard.php'; 
+   window.location.href='../../controller/admincontroller/pagecontroller.php?p=dashboard';
 })
 // got to item page
 items.addEventListener('click',function(){
-    window.location.href='./adminitem.php';
+    window.location.href='../../controller/admincontroller/pagecontroller.php?p=item';
 })
 // got to complaint page
 complaints.addEventListener('click',function(){
-    window.location.href='./admincomplaint.php';
+     window.location.href='../../controller/admincontroller/pagecontroller.php?p=complaint';
 })
 // logout
 logout.addEventListener('click',function(){
-    window.location.href='./login.php';
+     window.location.href='../../controller/admincontroller/logoutcontroller.php';
 })
 
 //Search
